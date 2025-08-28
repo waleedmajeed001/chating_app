@@ -1,0 +1,21 @@
+# FastAPI Framework
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+
+# Database & ORM
+SQLAlchemy==2.0.28
+psycopg2-binary==2.9.9
+pgvector==0.2.5
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# LLM Integrations
+google-generativeai==0.5.2   # For Gemini API
+openai==1.23.6               # Optional: If using OpenAI wrapper
+
+# HTTP Requests
+httpx==0.27.0
+
+# Data Validation
+pydantic==2.7.0
